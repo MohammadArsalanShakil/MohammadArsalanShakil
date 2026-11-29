@@ -1,106 +1,105 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:00F0FF,100:8A2BE2&height=120&section=header&text=Mohammad%20Arsalan%20Shakil&fontSize=42&fontAlignY=32&fontColor=ffffff&desc=AI%20Engineer%20%C2%B7%20RAG%20%26%20LLM%20Systems%20%C2%B7%20Full-Stack&descSize=16&descAlignY=55&animation=fadeIn" />
+  <img alt="Mohammad Arsalan Shakil — Senior .NET Engineer · AI (RAG, MCP, LLM integration)" src="https://capsule-render.vercel.app/api?type=rounded&color=0:00F0FF,100:8A2BE2&height=120&section=header&text=Mohammad%20Arsalan%20Shakil&fontSize=42&fontAlignY=32&fontColor=ffffff&desc=Senior%20.NET%20Engineer%20%C2%B7%20AI%20(RAG%2C%20MCP%2C%20LLM)&descSize=16&descAlignY=55&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00F0FF&center=true&vCenter=true&width=700&lines=Building+Production+RAG+%26+LLM+Systems;Retrieval+%C2%B7+Agentic+Pipelines+%C2%B7+n8n+Automation;Python+%C2%B7+.NET+Core+%C2%B7+FastAPI+%C2%B7+React;4%2B+Years+Full-Stack+%E2%86%92+Applied+AI+Engineering" />
+  <img alt="ASP.NET Core and Azure in production · RAG, MCP servers and LLM integration · Keycloak, OAuth 2.0 and OpenID Connect · 4+ years shipping .NET and React" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00F0FF&center=true&vCenter=true&width=700&lines=ASP.NET+Core+%26+Azure+in+production;RAG+%C2%B7+MCP+servers+%C2%B7+LLM+integration;Keycloak+%C2%B7+OAuth+2.0+%C2%B7+OpenID+Connect;4%2B+years+shipping+.NET+%26+React" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marsalanshakil">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://arsalan-shakil.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-arsalan--shakil.vercel.app-235C46?style=for-the-badge" /></a>
   &nbsp;
-  <a href="mailto:arsalanshakil9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://arsalan-shakil.vercel.app/cv.html"><img alt="View CV" src="https://img.shields.io/badge/CV-View-182D27?style=for-the-badge" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/marsalanshakil"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  &nbsp;
+  <a href="mailto:arsalanshakil9@gmail.com"><img alt="Email arsalanshakil9@gmail.com" src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🌌 About Me
+## About me
 
-AI Engineer with a full-stack engineering background, building **production RAG pipelines, agentic automation, and LLM-integrated systems**. I care about retrieval architecture that's actually correct (not just "vector search everything") and about shipping systems that run reliably, not just demos.
+I'm a senior .NET engineer in Lahore, Pakistan, and I build AI features that hold up in production. I care about retrieval that is actually correct (SQL for exact answers, vectors only where they earn their place) and about AI tools that keep data private and show their working.
 
-- 🧠 **AI & LLMs** — RAG pipeline design (hybrid SQL + vector retrieval), local/open-source LLMs via **Ollama**, provider-agnostic LLM backends, structured extraction, agentic workflows
-- ⚙️ **Automation** — autonomous business workflows with **n8n**, connecting APIs, LLMs, and data pipelines end-to-end
-- 🏗️ **Full-stack engineering** — scalable **.NET Core**, **React/React Native**, and **FastAPI** systems, deployed on **Azure**
-- 🔌 **IoT & Embedded** (background) — Arduino, Raspberry Pi, NodeMCU, real-time data systems
-- 🎓 **MS in Data Science** (Bahria University) — thesis on **Generative Adversarial Networks (GANs)** • **BS in Computer Science**
-- 💼 **4+ years** across the full SDLC: architecture → implementation → deployment → optimization
+- **.NET in production:** 4+ years of ASP.NET Core, Blazor and React applications for financial-services, healthcare and aerospace research teams, deployed on Azure
+- **Identity and integrations:** Keycloak, OAuth 2.0 and OpenID Connect single sign-on, multi-tenant sign-in, user migrations, Xero and webhook integrations with n8n
+- **AI and LLMs:** RAG pipelines, MCP servers, provider-agnostic LLM back ends, local models with Ollama, structured extraction
+- **Education:** MS in Data Science (Cum Laude), thesis on GAN training stability; BS in Computer Science, both from Bahria University
+- **Background:** real-time distributed systems on the actor model, plus Arduino, Raspberry Pi and NodeMCU projects
+
+Open to senior .NET / AI roles and to freelance projects: [portfolio](https://arsalan-shakil.vercel.app/) · [CV](https://arsalan-shakil.vercel.app/cv.html)
 
 ---
 
-## 🚀 Featured AI / LLM Projects
+## Live apps
+
+| App | What it does | Stack |
+|---|---|---|
+| [**Resource Manager**](https://resource-manager-sepia.vercel.app/) | Public catalogue of AI tools, models, agent skills, news and service status; compares models on context window and price per million tokens | `Next.js` `Supabase` `Vercel` |
+| [**Algorithm Visualizer**](https://algorithm-visualizer-seven-iota.vercel.app/) | Step-by-step dry runs and diagrams for 456 algorithms across 13 categories, each tracer tested against a reference version | `Next.js` `React` `TypeScript` |
+| [**Quran Study**](https://quran-study-sigma.vercel.app/) | Read and study the Quran with translations, tafsir, word-by-word and audio; reading needs no account | `Next.js` `Supabase` |
+| [**Ledgerly AI**](https://ledgerly-ai-pink.vercel.app/) *(early preview)* | Multi-currency personal finance assistant with an ML categoriser and LLM insights | `Next.js` `Supabase` `ML` |
+| [**Cactus Voice POC**](https://cactus-voice-poc.vercel.app/) | Speech to text to tool calls with two small models running in the browser, against a pretend smart home | `Vite` `React` `TypeScript` |
+
+## Featured AI and .NET projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| 📈 [**PSX**](https://github.com/MohammadArsalanShakil/PSX) | Daily Pakistan Stock Exchange briefing pipeline — KSE-100 data + LLM-filtered news, synthesized by a provider-agnostic LLM backend (Anthropic/OpenAI/Ollama/LM Studio). Includes an on-demand agent that reviews listed stocks against real audited financials and produces BUY/HOLD/AVOID verdicts with reasoning. Ships with retry/failure alerts and 30 offline unit tests. | `Python` `LLM` `RAG` |
-| 🏦 **BankRAG** *(personal project)* | Local-first MCP server for querying personal bank statements. Uses **hybrid retrieval** — a SQL transactions table for exact aggregation plus vector search for freeform questions — instead of pure vector RAG. Fully local (SQLite + sqlite-vec, local sentence-transformer embeddings); no financial data ever leaves the machine. | `Python` `SQLite` `sqlite-vec` `MCP` |
-| 🎯 **CV Matching Tool** *(personal project)* | Recruiter-facing tool that ranks candidates against job descriptions using LLM-based structured extraction (resume/JD → JSON) plus a weighted scoring model — semantic embedding similarity + skill coverage + experience, with a full explainability breakdown instead of black-box ATS keyword matching. | `.NET` `Postgres/pgvector` `React` |
+| [**groq-chat**](https://github.com/MohammadArsalanShakil/groq-chat) | React chat app with a .NET back end on Groq; a history toggle shows how LLMs depend on the context they are given; keys stay server-side, token usage shown | `C#` `.NET` `React` `Groq` |
+| [**DevKnowledgeAI**](https://github.com/MohammadArsalanShakil/DevKnowledgeAI) | Local CLI for questions across PDF books, with source quotes and page citations; declines answers it can't verify | `Python` `LangChain` `Ollama` |
+| [**PSX**](https://github.com/MohammadArsalanShakil/PSX) | Daily Pakistan Stock Exchange briefing from KSE-100 data and LLM-filtered news, plus an on-demand agent that reviews listed companies against audited financials; provider-agnostic LLM back end, retries, failure alerts, 30 offline tests | `Python` `LLM` |
+| [**EdgeHarness**](https://github.com/MohammadArsalanShakil/EdgeHarness) | Early-stage agent harness for local LLMs on a Raspberry Pi, with schema-checked tool calls and a permission layer for hardware actions | `Python` `llama.cpp` `MQTT` |
+| **Medical image de-identification** *(private)* | Local .NET tool that removes patient details from DICOM, PNG and JPEG images, plus an MCP server so an AI assistant can run it without seeing the data; 119 tests | `.NET 10` `MCP` `Tesseract` |
+| **BankRAG** *(private)* | Local MCP server for questions about bank statements: SQL for exact aggregation, vector search for free text; no data leaves the machine | `Python` `SQLite` `sqlite-vec` `MCP` |
 
-## 🛠️ Other Projects
+## Other projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| ☀️ [**Solar_Electricity_Calc**](https://github.com/MohammadArsalanShakil/Solar_Electricity_Calc) | Open-source residential solar + battery sizing calculator implementing a full load-audit-to-string-config methodology | `FastAPI` `React` `Python` |
-| 🖥️ [**Nexus_System_Monitor**](https://github.com/MohammadArsalanShakil/Nexus_System_Monitor) | Sci-fi cyan-hologram HUD dashboard streaming live machine vitals (CPU, GPU, network, temps) to the browser | `Python` `HTML` |
-| 🔐 [**Messenger / CryptographyUtils**](https://github.com/MohammadArsalanShakil/Messenger) | Encrypted messenger; its crypto layer is published on **NuGet** as `CryptographyUtils` for easy .NET integration | `C#` `.NET` |
-| 🌦️ [**WeatherApp**](https://github.com/MohammadArsalanShakil/WeatherApp) | Current-weather display app built in Blazor using OpenWeatherAPI | `Blazor` `C#` |
-| 🔑 [**JwtAuthRefreshTokenAPI**](https://github.com/MohammadArsalanShakil/JwtAuthRefreshTokenAPI) | JWT authentication with refresh-token flow for ASP.NET Core APIs | `C#` `.NET` |
+| [**DbCopy**](https://github.com/MohammadArsalanShakil/Database-Transfer) | Copies a SQL Server database's schema and data to another instance, using SMO to resolve dependencies | `C#` `.NET` `SQL Server` |
+| [**DbDriftChecker**](https://github.com/MohammadArsalanShakil/DbDriftChecker-oss) | Reports schema and data drift between two SQL Server databases | `C#` `.NET 8` |
+| [**JwtAuthRefreshTokenAPI**](https://github.com/MohammadArsalanShakil/JwtAuthRefreshTokenAPI) | JWT authentication with a refresh-token flow for an ASP.NET Core API | `C#` `.NET` |
+| [**CryptographyUtils**](https://github.com/MohammadArsalanShakil/Messenger) | Cryptography helpers published on NuGet as `CryptographyUtils` for .NET applications | `C#` `.NET` `NuGet` |
+| [**WeatherApp**](https://github.com/MohammadArsalanShakil/WeatherApp) | Current-weather app in Blazor using OpenWeatherAPI | `Blazor` `C#` |
+| [**Solar_Electricity_Calc**](https://github.com/MohammadArsalanShakil/Solar_Electricity_Calc) | Residential solar and battery sizing calculator, checked against a worked example with golden-master tests | `FastAPI` `React` `Python` |
+| [**Nexus_System_Monitor**](https://github.com/MohammadArsalanShakil/Nexus_System_Monitor) | Browser HUD dashboard for live CPU, GPU, memory, network and temperature readings | `Python` `HTML` |
+| [**Local LLMs on Android**](https://github.com/MohammadArsalanShakil/Running-Ollama-StableLM-1.6B-on-Android) | Guide to running Ollama and StableLM 2 1.6B fully on an Android phone | `Ollama` `Termux` |
 
 ---
 
-## 🧬 Tech Stack
+## Tech stack
 
-### 🧠 AI & Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama%20%2F%20Local%20LLMs-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-8A2BE2?style=for-the-badge)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+**.NET and back end:** C#, ASP.NET Core, .NET MVC, Blazor, Entity Framework, REST APIs, SignalR, FastAPI
 
-### 🤖 Automation
-![n8n](https://img.shields.io/badge/n8n-A020F0?style=for-the-badge&logo=n8n&logoColor=white)
-![API Automation](https://img.shields.io/badge/API%20%26%20Workflow%20Automation-00F0FF?style=for-the-badge)
+**AI and data:** RAG, MCP servers, LLM integration, Ollama and local models, pgvector, sqlite-vec, sentence-transformers, LangChain, Pandas, scikit-learn
 
-### 🖥️ Backend / Web / Mobile
-![.NET](https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+**Identity:** Keycloak, OAuth 2.0, OpenID Connect, OpenIddict, ASP.NET Identity, JWT
 
-### ☁️ Cloud & Data
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MS SQL](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Front end and mobile:** React, React Native, Angular, Next.js, TypeScript, Flutter
 
-### 🔌 Hardware / Embedded
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![NodeMCU](https://img.shields.io/badge/NodeMCU%20%2F%20ESP-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+**Cloud and DevOps:** Azure, Azure DevOps, GitHub Actions, Docker, IIS, n8n, Vercel
+
+**Databases:** SQL Server, PostgreSQL, SQLite, MySQL, MongoDB, Supabase
+
+**Hardware:** Arduino, Raspberry Pi, NodeMCU / ESP
 
 ---
 
-## 🌐 GitHub Stats
+## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=MohammadArsalanShakil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20&include_all_commits=true" height="160" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MohammadArsalanShakil&layout=compact&theme=tokyonight&hide_border=true&border_radius=20&langs_count=8&hide=makefile" height="160" />
+  <img alt="GitHub stats for MohammadArsalanShakil" src="https://github-readme-stats-sigma-five.vercel.app/api?username=MohammadArsalanShakil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20&include_all_commits=true" height="160" />
+  <img alt="Most used languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MohammadArsalanShakil&layout=compact&theme=tokyonight&hide_border=true&border_radius=20&langs_count=8&hide=makefile" height="160" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MohammadArsalanShakil&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=MohammadArsalanShakil&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
 </p>
 
 ---
 
-## 🤝 Open to Collaborate On
+## Open to work on
 
-**RAG & retrieval architecture** • **Agentic / LLM-orchestrated systems** • **n8n automation workflows** • **.NET / FastAPI backends for AI products** • **AI-powered business automation**
+**AI features in .NET products** · **RAG and retrieval design** · **MCP servers and agents** · **Keycloak / OpenID Connect sign-in** · **n8n and API integrations**
