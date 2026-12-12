@@ -96,8 +96,8 @@ Open to senior .NET / AI roles and to freelance projects: [portfolio](https://ar
 ## GitHub stats
 
 <p align="center">
-  <img alt="GitHub stats for MohammadArsalanShakil" src="https://github-readme-stats-sigma-five.vercel.app/api?username=MohammadArsalanShakil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20&include_all_commits=true" height="160" />
-  <img alt="Most used languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MohammadArsalanShakil&layout=compact&theme=tokyonight&hide_border=true&border_radius=20&langs_count=8&hide=makefile" height="160" />
+  <img alt="GitHub stats for MohammadArsalanShakil" src="https://github-readme-stats.vercel.app/api?username=MohammadArsalanShakil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20&include_all_commits=true" height="160" />
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadArsalanShakil&layout=compact&theme=tokyonight&hide_border=true&border_radius=20&langs_count=8&hide=makefile" height="160" />
 </p>
 
 <p align="center">
