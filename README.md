@@ -104,13 +104,6 @@ Open to senior .NET / AI roles and to freelance projects: [portfolio](https://ar
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=MohammadArsalanShakil&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
 </p>
 
-### Work account
-
-<p align="center">
-  <img alt="GitHub stats for dejaroworkpk-creator" src="https://github-readme-stats.vercel.app/api?username=dejaroworkpk-creator&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
-  <img alt="GitHub contribution streak for dejaroworkpk-creator" src="https://streak-stats.demolab.com?user=dejaroworkpk-creator&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
-</p>
-
 ---
 
 ## Open to work on
