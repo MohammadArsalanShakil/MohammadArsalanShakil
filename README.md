@@ -1,10 +1,16 @@
-<!-- Header Banner -->
+<!-- Header Banner (switches with the viewer's GitHub theme) -->
 <p align="center">
-  <img alt="Mohammad Arsalan Shakil — Senior .NET Engineer · AI (RAG, MCP, LLM integration)" src="https://capsule-render.vercel.app/api?type=rounded&color=0:00F0FF,100:8A2BE2&height=120&section=header&text=Mohammad%20Arsalan%20Shakil&fontSize=42&fontAlignY=32&fontColor=ffffff&desc=Senior%20.NET%20Engineer%20%C2%B7%20AI%20(RAG%2C%20MCP%2C%20LLM)&descSize=16&descAlignY=55&animation=fadeIn" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
+    <img alt="arsalan.shakil — Mohammad Arsalan Shakil, Senior .NET Engineer · AI (RAG, MCP, LLM integration)" src="assets/banner-dark.png" width="100%" />
+  </picture>
 </p>
 
+<h3 align="center">Senior .NET Engineer · AI (RAG, MCP, LLM integration)</h3>
+
 <p align="center">
-  <img alt="ASP.NET Core and Azure in production · RAG, MCP servers and LLM integration · Keycloak, OAuth 2.0 and OpenID Connect · 4+ years shipping .NET and React" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00F0FF&center=true&vCenter=true&width=700&lines=ASP.NET+Core+%26+Azure+in+production;RAG+%C2%B7+MCP+servers+%C2%B7+LLM+integration;Keycloak+%C2%B7+OAuth+2.0+%C2%B7+OpenID+Connect;4%2B+years+shipping+.NET+%26+React" />
+  <img alt="ASP.NET Core and Azure in production · RAG, MCP servers and LLM integration · Keycloak, OAuth 2.0 and OpenID Connect · 4+ years shipping .NET and React" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=ASP.NET+Core+%26+Azure+in+production;RAG+%C2%B7+MCP+servers+%C2%B7+LLM+integration;Keycloak+%C2%B7+OAuth+2.0+%C2%B7+OpenID+Connect;4%2B+years+shipping+.NET+%26+React" />
 </p>
 
 <p align="center">
