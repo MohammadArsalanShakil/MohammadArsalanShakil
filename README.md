@@ -96,7 +96,7 @@ Open to senior .NET / AI roles and to freelance projects: [portfolio](https://ar
 ## GitHub stats
 
 <p align="center">
-  <img alt="GitHub stats for MohammadArsalanShakil" src="https://github-readme-stats.vercel.app/api?username=MohammadArsalanShakil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20&include_all_commits=true" height="160" />
+  <img alt="GitHub stats for MohammadArsalanShakil" src="https://github-readme-stats.vercel.app/api?username=MohammadArsalanShakil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
   <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadArsalanShakil&layout=compact&theme=tokyonight&hide_border=true&border_radius=20&langs_count=8&hide=makefile" height="160" />
 </p>
 
@@ -104,11 +104,11 @@ Open to senior .NET / AI roles and to freelance projects: [portfolio](https://ar
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=MohammadArsalanShakil&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
 </p>
 
-### Work account: [@dejaroworkpk-creator](https://github.com/dejaroworkpk-creator)
+### Work account
 
 <p align="center">
-  <a href="https://github.com/dejaroworkpk-creator"><img alt="GitHub stats for dejaroworkpk-creator" src="https://github-readme-stats.vercel.app/api?username=dejaroworkpk-creator&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20" height="160" /></a>
-  <a href="https://github.com/dejaroworkpk-creator"><img alt="GitHub contribution streak for dejaroworkpk-creator" src="https://streak-stats.demolab.com?user=dejaroworkpk-creator&theme=tokyonight&hide_border=true&border_radius=20" height="160" /></a>
+  <img alt="GitHub stats for dejaroworkpk-creator" src="https://github-readme-stats.vercel.app/api?username=dejaroworkpk-creator&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
+  <img alt="GitHub contribution streak for dejaroworkpk-creator" src="https://streak-stats.demolab.com?user=dejaroworkpk-creator&theme=tokyonight&hide_border=true&border_radius=20" height="160" />
 </p>
 
 ---
